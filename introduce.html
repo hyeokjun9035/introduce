@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: black;
+        }
+
+        #a {
+            /* display: flex; */
+            justify-content: center;
+            align-items: flex-start;
+            background-image: url("123.gif");
+            background-size: cover;
+            min-height: 100vh;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            padding: 20px 0;
+        }
+
+        #f{
+            width: 770px;
+            height: 100px;
+            background: linear-gradient(to top,rgb(239, 74, 88), rgb(237, 217, 217));
+            text-align: center;
+            font-size: 40px;
+            font-weight: bold;
+            margin: 10px 370px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .b {
+            width: 280px;
+            height: 720px;
+            background: linear-gradient(to left, rgb(213, 101, 3), rgb(239, 216, 216));
+            padding: 15px 10px;
+            margin: -10px 370px;
+            float: left;
+        }
+
+        #c {
+            width: 450px;
+            height: 750px;
+            background: linear-gradient(to right, rgb(218, 6, 6), rgb(239, 209, 209));
+            padding-left: 20px;
+            margin: -10px -370px;
+            float: left;
+
+        }
+
+        #d {
+            width: 230px;
+            height: 200px;
+            border: 1px solid black;
+            margin: 10px;
+            background-image: url("가나디.jpg");
+            background-repeat: no-repeat;
+            border-radius: 50%;
+            clear: both;
+        }
+
+        #g{
+            width: 295px;
+            height: 200px;
+            border: 1px solid black;
+            margin: 10px -9px;
+            background-image: url("son.gif");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+            border: 50%;
+            clear: both;
+        }
+        #g img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* or contain depending on preference */
+}
+
+        #e {
+            font-weight: bold;
+            text-align: center;
+        }
+
+        table,
+        tr,
+        td,
+        th {
+            border: 2px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+            text-align: center;
+        }
+
+        ul,
+        li {
+            margin-left: -5px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: blue;
+            text-decoration: underline;
+        }
+
+        .time {
+            font-size: 45px;
+            margin-left: -10px;
+            font-weight: bold;
+            color: rgb(153, 51, 148);
+        }
+        #text{
+            color: rgb(64, 105, 227);
+            font-size: 17px;
+            font-weight: bold;
+            font-style: 맑은고딕;
+            margin: 10px -5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="a">
+    <div id="f">자기소개 Page</div>
+
+        <div class="b">
+            <div id="d" style="background-size:cover ;"></div>
+            <h3 style="text-align: center;">Kwon Hyeok Jun(권혁준)</h3>
+            <div style="margin-top: 10px;">
+                프로그래밍 처음 시작!
+            </div>
+            <div style="margin-top: 10px;">
+                주소 : Inchen, Korea
+            </div>
+            <div style="margin-top: 10px;">
+                Email : gurwns9035@naver.com
+            </div>
+            <div style="margin-top: 10px;">
+                <span>Git 주소 : <a href="https://github.com/hyeokjun9035/html.git" target="_blank">Github</a></span>
+            </div>
+            <div class="time">현재시간</div>
+            <div id="g" style="background-size:cover ;" onclick="fnChange()"></div>
+            <div id="text"></div>
+        </div>
+        <div id="c">
+            <br>
+            개발자가 되기 위하여 공부중입니다.
+            <br>
+            취업을 목표로 열심히 코딩 공부중입니다~
+            <br>
+            <h2>Experience</h2>
+            <ul>
+                <li>프론트엔드
+                    <ul>
+                        <li>HTML/CSS/JAVASCRIPT</li>
+                        <li>Vue.js(자세히 F배울 예정)</li>
+                    </ul>
+                </li>
+                <li>백엔드
+                    <ul>
+                        <li>자바(아직 잘 못함)</li>
+                        <li>오라클(아직 잘 못함)</li>
+                        <li>Express(배울 예정)</li>
+                        <li><span style="color: rgb(0, 0, 255); font-weight: bold;">백엔드쪽에 흥미를 더 가지고 있음</span></li>
+                    </ul>
+                </li>
+            </ul>
+            <h2>보유기술</h2>
+            <ul>
+                <li>자바</li>
+                <li>오라클</li>
+                <li>HTML/CSS/JAVASCRIPT</li>
+            </ul>
+            <h2>Education</h2>
+            <div style="padding-left: 170px; color: rgb(30, 0, 255); font-weight: bold; padding: 5px;">학력사항</div>
+            <table>
+                <tr>
+                    <th>출신학교</th>
+                    <th>전공</th>
+                    <th>기간</th>
+                    <th>구분</th>
+                </tr>
+                <tr>
+                    <td>XX대학교</td>
+                    <td>전자공학과</td>
+                    <td>20XX.3~20XX.2</td>
+                    <td rowspan="2">졸업</td>
+                </tr>
+                <tr>
+                    <td>XX 고등학교</td>
+                    <td>이과</td>
+                    <td>20XX.3~20XX.2</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>
+<script>
+    setInterval(() => {
+        let g = new Date();
+        let td = document.querySelector(".time");
+        let time = g.getHours() + "시" + g.getMinutes() + "분" + g.getSeconds() + "초";
+        td.innerHTML = time;
+    }, 1000);
+
+    let title = "잘 부탁드립니다!! 위 gif를 눌러주세요!";
+    let text = document.querySelector("#text");
+    let i = 0;
+
+    let func = setInterval(() => {
+        let word = title.charAt(i++);
+        text.innerHTML += word;
+
+        if(i>title.length){
+            text.innerHTML = "";
+            i = 0;
+        }
+
+    }, 200);
+
+    let toggled = false;
+
+    function fnChange(){
+    let obj = document.querySelector("#g");
+    if (!toggled) {
+        obj.style.backgroundImage = "url('img5.png')";
+    } else {
+        obj.style.backgroundImage = "url('son.gif')";
+    }
+    toggled = !toggled;
+}
+
+</script>
